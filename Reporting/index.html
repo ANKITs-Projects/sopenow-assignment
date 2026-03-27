@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.4.0"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul class="left-header">
+          <li><i class="fa-solid fa-bars"></i></li>
+          <li><img src="./assets/logo.png" alt="" /></li>
+          <li><span>Management Live</span></li>
+        </ul>
+        <div class="right-header">
+          <ul>
+            <li>
+              <span><i class="fa-solid fa-house"></i></span>
+              <span>Home</span>
+            </li>
+            <li>
+              <span><i class="fa-solid fa-person"></i></span>
+              <span>Admission</span>
+              <span><i class="fa-solid fa-chevron-down"></i></span>
+            </li>
+            <li class="user-logo">
+              <img src="./assets/user.png" alt="" />
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="container">
+      <!-- Side bar -->
+      <aside class="side-bar">
+        <ul>
+          <li><i class="fa-solid fa-magnifying-glass"></i></li>
+          <li><i class="fa-solid fa-filter"></i></li>
+          <li><i class="fa-solid fa-calculator"></i></li>
+          <li><i class="fa-solid fa-truck-medical"></i></li>
+          <li><i class="fa-solid fa-tv"></i></li>
+          <li><i class="fa-solid fa-user-doctor"></i></li>
+          <li><i class="fa-solid fa-book-medical"></i></li>
+          <li><i class="fa-solid fa-house-medical"></i></li>
+          <li><i class="fa-solid fa-globe"></i></li>
+          <li><i class="fa-solid fa-route"></i></li>
+          <li><i class="fa-solid fa-location-dot"></i></li>
+          <li><i class="fa-solid fa-chart-line"></i></li>
+        </ul>
+      </aside>
+
+      <!-- Middle part -->
+      <section class="middle-part">
+        <!-- Matrix  List -->
+        <div class="matrix-list">
+          <h3>Key Metrics</h3>
+          <ul>
+            <li>
+              <div class="list-text">
+                <p>Queue to Registration</p>
+                <h5>Registration Time</h5>
+              </div>
+              <div class="list-icon">
+                <i class="fa-regular fa-clock"></i>
+                <span>00:34</span>
+              </div>
+            </li>
+            <li>
+              <div class="list-text">
+                <p>Queue to Registration</p>
+                <h5>Registration Time</h5>
+              </div>
+              <div class="list-icon">
+                <i class="fa-regular fa-clock"></i>
+                <span>00:34</span>
+              </div>
+            </li>
+            <li>
+              <div class="list-text">
+                <p>Queue to Registration</p>
+                <h5>Registration Time</h5>
+              </div>
+              <div class="list-icon">
+                <i class="fa-regular fa-clock"></i>
+                <span>00:34</span>
+              </div>
+            </li>
+            <li>
+              <div class="list-text">
+                <p>Queue to Registration</p>
+                <h5>Registration Time</h5>
+              </div>
+              <div class="list-icon">
+                <i class="fa-regular fa-clock"></i>
+                <span>00:34</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Middle Cart -->
+        <div class="middle-matrix-cart">
+          <div class="left-mpc">
+            <h5>Total Visits</h5>
+            <span>142</span>
+          </div>
+          <div class="rigth-mpc">
+            <h5>Visit Time</h5>
+            <p>Registration to discharge</p>
+            <span>02:15</span>
+          </div>
+        </div>
+
+        <!-- last part -->
+        <div class="last-matrix-cart" id="completed-payrole-residency"></div>
+      </section>
+
+      <!-- last part -->
+      <section class="last-part">
+        <div class="row-1-lp">
+          <div class="zone no-scrollbar">
+            <div class="zone-table"></div>
+          </div>
+
+          <div class="chart-card">
+          </div>
+        </div>
+
+        <div class="row-2-lp">
+          <div class="chart-card">
+          </div>
+          <div class="chart-card">
+          </div>
+          <div class="chart-card">
+          </div>
+        </div>
+
+        <div class="row-3-lp">
+          <div class="waiting-cart">
+            <h6>Current</h6>
+            <h3>Waiting Status</h3>
+            <span><i class="fa-regular fa-hourglass-half"></i></span>
+          </div>
+
+          <div class="data-cart">
+            <div>
+              <div class="head-data">
+                <p>
+                  <i class="fa-solid fa-briefcase"></i>For <span>Triage</span>
+                </p>
+              </div>
+
+              <div class="bottom-data">
+                <div>
+                  <i class="fa-solid fa-people-line"></i>
+                  <span>18</span>
+                </div>
+
+                <div class="icon-time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>00:34</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="head-data">
+                <p>
+                  <i class="fa-solid fa-briefcase"></i>For <span>Triage</span>
+                </p>
+              </div>
+
+              <div class="bottom-data">
+                <div>
+                  <i class="fa-solid fa-people-line"></i>
+                  <span>18</span>
+                </div>
+
+                <div class="icon-time">
+                  <i class="fa-regular fa-clock"></i>
+                  <span>00:34</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="doctor-cart">
+            <div class="head-doctor-cart">
+              <div>
+                <i class="fa-solid fa-people-line"></i>
+                <span>Doctor Statistics</span>
+              </div>
+              <div class="input-div">
+                <input
+                  type="text"
+                  placeholder="Search heare.."
+                  id="search-doc"
+                />
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+            </div>
+
+            <div class="doctor-data">
+              <div>
+                <span>Doctor</span>
+                <span>Patient</span>
+                <span>Time</span>
+              </div>
+
+              <ul id="docstats-data"></ul>
+
+              <div class="pagination" id="doc-pagination">
+                <button id="previous-doc">
+                  <i class="fa-solid fa-angle-left"></i>
+                </button>
+                <!-- <span id="current-page">1 -->
+                <ul id="current-page">
+                  <li style="visibility: hidden;">0</li>
+
+                  <li style="background-color: #676795;">1</li>
+
+                  <li>2</li>
+                </ul>
+                <!-- </span> -->
+                <button id="next-doc">
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script type="module" src="./js/index.js" defer></script>
+</html>
